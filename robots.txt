@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soaghat.arabiccontracts.com/sitemap.xml
