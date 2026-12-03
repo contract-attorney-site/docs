@@ -87,7 +87,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 main{overflow-x:clip}
 h1,h2,h3,p,li,summary{overflow-wrap:break-word}
 h1,h2.sec{max-width:100%}
-.card img{object-fit:cover;object-position:center}
+.card img{object-fit:cover;object-position:50% 18%}
 .skip{position:absolute;top:-70px;inset-inline-start:14px;background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;z-index:100;transition:top .2s;text-decoration:none}
 .skip:focus{top:10px;color:#fff}
 :focus-visible{outline:2.5px solid var(--gold);outline-offset:2px;border-radius:6px}
