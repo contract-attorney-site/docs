@@ -97,6 +97,7 @@ h1,h2.sec{max-width:100%}
 footer{box-shadow:inset 0 1px 0 #ffffff12}
 footer .cols>div+div{border-inline-start:1px solid #ffffff14;padding-inline-start:22px}
 footer a:hover{text-decoration:underline;text-underline-offset:4px}
+footer h4 img{background:#fff;border-radius:50%;padding:2px}
 .mbtn:active{background:#e8a02033}
 .hero h1{letter-spacing:-.2px}
 .totop{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));right:18px;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--navy);border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px #14213d22;z-index:60;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s,border-color .2s,color .2s}
