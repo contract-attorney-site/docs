@@ -82,7 +82,11 @@ footer a:hover{color:var(--gold)}footer .copy{max-width:1080px;margin:24px auto 
 @font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/fonts/tajawal-latin-800.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
 picture{display:contents}
-img{height:auto}
+img{height:auto;max-width:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main{overflow-x:clip}
+h1,h2,h3,p,li,summary{overflow-wrap:break-word}
+h1,h2.sec{max-width:100%}
 .card img{object-fit:cover;object-position:center}
 .skip{position:absolute;top:-70px;inset-inline-start:14px;background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;z-index:100;transition:top .2s;text-decoration:none}
 .skip:focus{top:10px;color:#fff}
