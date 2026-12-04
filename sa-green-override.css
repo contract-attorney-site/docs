@@ -1,0 +1,17 @@
+:root{--navy:#006c35;--navy2:#00562a;--gold:#fff;--gold2:#fff;--ink:#12261b;--mut:#4b5d52;--bg:#f6faf7;--line:#dbe8df}
+body{background:#fff}
+a{color:#006c35}
+h1,h2,h3{color:#006c35}
+header{background:#006c35;border-image:none;border-bottom:3px solid #fff;box-shadow:0 2px 10px #00000026}
+header a:hover,header nav a.on,header .brand,header .brand b{color:#fff;background:none;-webkit-text-fill-color:#fff}
+header nav a:after{background:#fff}
+h2.sec:after{background:#006c35}
+.hero{background:#006c35;border:0;box-shadow:0 12px 28px #006c3533;border-radius:14px;color:#fff}
+.hero h1,.hero h1 .hl{color:#fff}.hero h1 .hl{border-bottom:3px solid #fff}
+.hero a,.btn,.cta{background:#fff!important;color:#006c35!important}
+::selection{background:#006c3533}
+.steps:before{border-top-color:#006c3555}
+.steps li:before{background:#006c35;color:#fff;box-shadow:0 0 0 3px #e6f2ea}
+@media(max-width:640px){.htitle{color:#fff!important}}
+.card .go,.go{color:#006c35}
+.kick{color:#006c35}
