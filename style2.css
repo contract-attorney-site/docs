@@ -612,7 +612,7 @@ footer .cols>div+div{border-inline-start-color:rgba(212,180,131,.25)}
 .bar1{background:var(--wa);color:#fff}.bar1:hover{background:#17613c}
 .totop{background:#fff;border-color:var(--gold);color:var(--navy)}
 /* tables (one page) */
-main table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+main table{border-collapse:collapse}
 main th{background:var(--navy);color:#fff}main td,main th{padding:10px 12px;border:1px solid #e5e7eb}
 /* print */
 @media print{header,.bar,.totop,.pk,footer .cols{display:none!important}body{background:#fff}footer,.hero{background:#fff!important;color:#12263A!important}.hero h1,.hero p{color:#12263A!important}footer a,footer .copy{color:#12263A!important}main a{color:#12263A;text-decoration:underline}}
@@ -664,7 +664,10 @@ h2.grp{font-size:1.25rem;border-inline-start:5px solid var(--gold);padding-inlin
 .brief :focus-visible{outline:3px solid var(--gold-t);outline-offset:2px}
 .brief .btn,.brief button.btn{background:var(--gold);color:var(--navy);min-height:48px;border-radius:12px;font-weight:800;border:0}
 /* table page: edge hint */
-main table{box-shadow:inset -12px 0 10px -12px rgba(18,38,58,.35),inset 12px 0 10px -12px rgba(18,38,58,.35)}
+/* tables scroll inside .tbl only, and the cue is a fade on the edge that hides
+   content - the old display:block made the table box wider than its columns,
+   which left a dead band inside the card on desktop. */
+@media(max-width:700px){.tbl{position:relative}.tbl::after{content:"";position:absolute;top:0;bottom:0;left:0;width:26px;pointer-events:none;background:linear-gradient(to right,rgba(255,255,255,.96),rgba(255,255,255,0))}}
 
 
 /* icons: single-colour navy files; on dark surfaces invert to a warm light tone */
