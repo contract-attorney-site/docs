@@ -5,7 +5,7 @@ import re
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = "https://sa.arabiccontracts.com"
+BASE = "https://legal.arabiccontracts.com"
 UA = {"User-Agent": "Mozilla/5.0 (archive-builder)"}
 SKIP = {"", "404.html", "testimonials.html", "types.html"}
 

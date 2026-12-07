@@ -31,4 +31,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://sa.arabiccontracts.com/sitemap.xml
+Sitemap: https://legal.arabiccontracts.com/sitemap.xml
